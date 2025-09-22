@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a 3D coop driving Game, where you and a Friend need to drive a Car together.<br>🤝 I’m looking to collaborate on small indie game projects and game tools.<br>👐 I’m looking for help with optimizing Unity shaders and improving gameplay feel.<br>🌱 I’m currently learning advanced C# patterns and procedural level Generation.<br>💬 Ask me about game development, Unity, or creative coding ideas.<br>⚡ Fun fact: I enjoy experimenting with game mechanics and trying out new ideas.
+🔭 I’m currently working on a 3D coop driving Game, where you and a Friend need to drive a Car together.<br>🤝 I’m looking to collaborate on small indie game projects and game tools.<br>👐 I’m looking for help with optimizing Unity shaders and improving gameplay feel.<br>🌱 I’m currently learning advanced C# patterns and procedural level Generation.<br>📫 How to reach me: Discord (vincdc) or E-Mail (info@vincdev.de)<br><br>💬 Ask me about game development, Unity, or creative coding ideas.<br>⚡ Fun fact: I enjoy experimenting with game mechanics and trying out new ideas.
 
 
 ## 🌐 Socials:
